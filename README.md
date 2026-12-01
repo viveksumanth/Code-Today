@@ -79,6 +79,7 @@ Motive - keep track of my leetcode
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/viveksumanth/Code-Today/tree/master/0263-ugly-number) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/viveksumanth/Code-Today/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Hash Table
 |  |
